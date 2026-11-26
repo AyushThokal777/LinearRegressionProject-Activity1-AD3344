@@ -38,14 +38,23 @@ Using this real-world dataset from Kaggle, we train a **Basic Linear Regression*
 
 ## 📁 4. Files in this Folder
 - [`Linear_Regression_Model.ipynb`](file:///f:/RCA/Linear%20regression/Linear_Regression_Model.ipynb): Full Colab-ready notebook with pre-executed cell outputs and graphs.
-- [`insurance.csv`](file:///f:/RCA/Linear%20regression/insurance.csv): Kaggle medical dataset.
-- [`run_model.py`](file:///f:/RCA/Linear%20regression/run_model.py): Standalone Python script.
-- [`regression_plot.png`](file:///f:/RCA/Linear%20regression/regression_plot.png): High-resolution plot showing the regression best-fit line.
-- [`model_output_summary.txt`](file:///f:/RCA/Linear%20regression/model_output_summary.txt): Metrics and equation summary.
-
+- [`insurance.csv`]
 ---
 
 ## 🚀 5. How to Run on Google Colab
 1. Open [Google Colab](https://colab.research.google.com/).
 2. Click **Upload** and choose [`Linear_Regression_Model.ipynb`](file:///f:/RCA/Linear%20regression/Linear_Regression_Model.ipynb).
 3. Click **Runtime > Run all**. The notebook pulls the dataset seamlessly via web URL without requiring any manual file upload or Kaggle API keys.
+
+## 👤 Author
+
+Developed and authored by **[Ayush Thokal](https://github.com/AyushThokal777)**.
+Guidance by **[Ravi Parkhe](https://github.com/RaviParkhe)**.
+
+- **GitHub Profile**: [https://github.com/AyushThokal777](https://github.com/AyushThokal777)
+
+---
+
+## 🤝 Acknowledgments & Special Thanks
+
+Special thanks to **[complexiota](https://github.com/complexiota)** ([https://github.com/complexiota](https://github.com/complexiota)) and **[Ravi Parkhe](https://github.com/RaviParkhe)** for the guidance, mentorship, and support that helped build this project!
